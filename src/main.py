@@ -1,4 +1,4 @@
-print("Hello, World!")
+print("Hello, World! Updated by hotfix!")
 
 # Функция для сложения двух чисел
 def addition(a, b):
